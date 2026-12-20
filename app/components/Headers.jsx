@@ -8,10 +8,9 @@ const Headers = () => {
     return (
         <div className='w-11/12 max-w-3xl pt-32 sm:pt-40 lg:pt-44 text-center mx-auto min-h-screen flex flex-col items-center justify-center gap-4'>
             <motion.div
-                initial={{ scale: 0, opacity: 0 }}
-                whileInView={{ scale: 1, opacity: 1 }}
+                initial={{ scale: 0.9, opacity: 0 }}
+                animate={{ scale: 1, opacity: 1 }}
                 transition={{ duration: 1, type: "spring", stiffness: 120 }}
-                viewport={{ once: true }}
                 className='text-center relative'>
                 <motion.div
                     animate={{ y: [0, -10, 0] }}
@@ -23,9 +22,8 @@ const Headers = () => {
             </motion.div>
             <motion.h3
                 initial={{ opacity: 0, y: -20 }}
-                whileInView={{ opacity: 1, y: 0 }}
+                animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: .6, delay: .5 }}
-                viewport={{ once: true }}
                 className='flex items-end gap-2 text-xl md:text-2xl mb-3 font-ovo text-center'>Hi! I'm Ahmed Bahget
                 <motion.span
                     initial={{ rotate: 0 }}
@@ -112,7 +110,7 @@ const Headers = () => {
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
                     target='_blank'
-                    href='https://docs.google.com/document/d/1RSBCqFwKfO7C-RFGa_0eEKcLq1PhCX6CjZaGA1zKwFs/edit?usp=sharing'
+                    href='/Ahmed-Bahget-Software-Developer.pdf'
                     className='px-10 py-3 border rounded-full border-gray-500 flex items-center gap-2 hover:bg-gray-50 transition'
                 >
                     My resume
