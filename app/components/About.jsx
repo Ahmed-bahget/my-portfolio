@@ -359,7 +359,7 @@ const ExperienceCard = () => {
  
  {exp.company} | {exp.location} | {exp.period}
  
- <ul className={\`list-disc pl-5 space-y-2 transition-all duration-300 ${isExpanded ? 'max-h-full' : 'max-h-48 overflow-hidden'}\`}>
+ <ul className={"list-disc pl-5 space-y-2 transition-all duration-300 " + (isExpanded ? "max-h-full" : "max-h-48 overflow-hidden")}>
  {exp.responsibilities.map((item, idx) => (
  
  {item}
